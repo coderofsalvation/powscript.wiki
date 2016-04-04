@@ -1,5 +1,7 @@
-* include external scripts during **compiletime** using `require`
-* include exetrnal scripts during **runtime** using `source`
+to include external scripts 
+
+* use `source` to include during **runtime**
+* use `require` to include during **compiletime**
 
 ####  /myapp.pow
 
