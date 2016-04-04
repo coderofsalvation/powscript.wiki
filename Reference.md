@@ -1,3 +1,5 @@
+# Syntax
+
 <table style="width:100%">
   <tr>
     <th>What</th>
@@ -162,6 +164,27 @@ for i in "${bla[@]}"; do
 done
 
 echo "${bla[0]}"
+        </code>
+      </pre>
+    </td>
+  </tr>
+
+  <tr>
+    <td><b>read file line by line (shared scope)</b></td>
+    <td>
+      <pre>
+        <code>
+for line from $selfpath/foo.txt
+  echo "->"$line
+        </code>
+      </pre>
+    </td>
+    <td>
+      <pre>
+        <code>
+  while IFS="" read -r line; do
+    echo "->"$line
+  done < $1
         </code>
       </pre>
     </td>
@@ -493,3 +516,11 @@ decorate_string "foo"
   </tr>
 
 </table>
+
+# Predefined vars
+
+| **description**           | **variable name** | **example**                        |
+|---------------------------|-------------------|------------------------------------|
+| script path               | $selfpath         | for line in $selfpath/foo.txt      |
+| current working directory | $self             | ls $self/*                         |
+| temporary file            | $tmpfile          | echo '{foo:"bar"}' > $tmpfile.json |
