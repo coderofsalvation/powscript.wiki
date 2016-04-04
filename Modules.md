@@ -1,4 +1,4 @@
-source remote scripts
+use external scripts with 'require'
 
 ####  /myapp.pow
 
