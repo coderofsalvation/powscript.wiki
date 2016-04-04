@@ -271,30 +271,6 @@ echo -e "foo\nbar\n" | pipemap myfunc
   </tr>
   
   <tr>
-    <td><b>FP: curry</b></td>
-    <td>
-      <pre>
-        <code>
-myfunc()
-  echo "1=$1 2=$2"
-
-curry curriedfunc abc
-echo -e "foo\nbar\n" | pipemap curriedfunc
-
-# outputs: '1=abc 2=foo' and '1=abc 2=bar'
-        </code>
-      </pre>
-    </td>
-    <td>
-      <pre>
-        <code>
-
-        </code>
-      </pre>
-    </td>
-  </tr>
-  
-  <tr>
     <td><b>easy math</b></td>
     <td>
       <pre>
@@ -394,7 +370,31 @@ when done
       </pre>
     </td>
   </tr>
-  
+
+  <tr>
+    <td><b>FP: curry</b></td>
+    <td>
+      <pre>
+        <code>
+myfunc()
+  echo "1=$1 2=$2"
+
+curry curriedfunc abc
+echo -e "foo\nbar\n" | pipemap curriedfunc
+
+# outputs: '1=abc 2=foo' and '1=abc 2=bar'
+        </code>
+      </pre>
+    </td>
+    <td>
+      <pre>
+        <code>
+
+        </code>
+      </pre>
+    </td>
+  </tr>
+    
   <tr>
     <td><b>FP: array values, keys</b></td>
     <td>
