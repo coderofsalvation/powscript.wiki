@@ -376,7 +376,7 @@ myfunc()
   echo "one"
   echo "two"
 
-await myfunc 123 then foreachline
+await myfunc 123 then for line
   echo "line: $*"
 when done
   echo "async done"
