@@ -1,4 +1,4 @@
-# Create 1 portable bashscript.
+source remote scripts
 
 ####  /myapp.pow
 
