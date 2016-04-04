@@ -315,6 +315,85 @@ math '9 / 2' 4
       </pre>
     </td>
   </tr>
+
+  <tr>
+    <td><b>Easy async</b></td>
+    <td>
+      <pre>
+        <code>
+myfunc()
+  sleep 1s
+  echo "one"
+
+await myfunc 123 then
+  echo "async done"
+
+        </code>
+      </pre>
+    </td>
+    <td>
+      <pre>
+        <code>
+# outputs: one
+#          async done
+        </code>
+      </pre>
+    </td>
+  </tr>
+
+  <tr>
+    <td><b>Easy async pipe</b></td>
+    <td>
+      <pre>
+        <code>
+myfunc()
+  sleep 1s
+  echo "one"
+
+await myfunc 123 then |
+  cat -                                                                                                                                                                                           
+when done
+  echo "async done"
+        </code>
+      </pre>
+    </td>
+    <td>
+      <pre>
+        <code>
+# outputs: one
+#          async done
+        </code>
+      </pre>
+    </td>
+  </tr>
+
+  <tr>
+    <td><b>Easy async pipe (per line)</b></td>
+    <td>
+      <pre>
+        <code>
+myfunc()
+  sleep 1s
+  echo "one"
+  echo "two"
+
+await myfunc 123 then foreachline
+  echo "line: $*"
+when done
+  echo "async done"
+        </code>
+      </pre>
+    </td>
+    <td>
+      <pre>
+        <code>
+# outputs: line: one
+#          line: two
+#          async done
+        </code>
+      </pre>
+    </td>
+  </tr>
   
   <tr>
     <td><b>FP: array values, keys</b></td>
