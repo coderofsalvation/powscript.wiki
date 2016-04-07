@@ -271,14 +271,14 @@ foo "$@"
   </tr>
   
   <tr>
-    <td><b>pipemap unwraps a pipe</b></td>
+    <td><b>mappipe unwraps a pipe</b></td>
     <td>
       <pre>
         <code>
 myfunc()
   echo "value=$1"
 
-echo -e "foo\nbar\n" | pipemap myfunc
+echo -e "foo\nbar\n" | mappipe myfunc
 
 # outputs: 'value=foo' and 'value=bar'
         </code>
@@ -403,7 +403,7 @@ myfunc()
   echo "1=$1 2=$2"
 
 curry curriedfunc abc
-echo -e "foo\nbar\n" | pipemap curriedfunc
+echo -e "foo\nbar\n" | mappipe curriedfunc
 
 # outputs: '1=abc 2=foo' and '1=abc 2=bar'
         </code>
