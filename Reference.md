@@ -352,9 +352,11 @@ myfunc()
   echo "one"
 
 await myfunc 123 then |
-  cat -                                                                                                                                                                                           
+  cat -
+
 when done
   echo "async done"
+
         </code>
       </pre>
     </td>
@@ -516,6 +518,7 @@ decorate_string "foo"
       </pre>
     </td>
   </tr>
+
   </tbody>
 </table>
 
