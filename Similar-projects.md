@@ -1,3 +1,6 @@
+Here are similar projects which i found, which all require a certain development environment to be installed.
+Powscript, only requires bash only instead, which can be handy for IoT/embedded systems.
+
 
 [cash](https://github.com/aseemk/cash)
 > language: javascript
