@@ -1,12 +1,14 @@
 # Syntax
 
-<table style="width:100%">
-  <tr>
-    <th>What</th>
-    <th>Powscript</th>
-    <th>Bash output</th>
-  </tr>
-
+<table style="">
+  <thead>
+    <tr>
+      <th>What</th>
+      <th>Powscript</th>
+      <th>Bash output</th>
+    </tr>
+  </thead>
+  <tbody>
   <tr>
     <td><b>functions</b></td>
     <td>
@@ -514,7 +516,7 @@ decorate_string "foo"
       </pre>
     </td>
   </tr>
-
+  </tbody>
 </table>
 
 # Predefined vars
