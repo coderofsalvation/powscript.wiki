@@ -1,12 +1,14 @@
-to include external scripts 
+to include external scripts / cmd
 
 * use `source` to include during **runtime**
 * use `require` to include during **compiletime**
+* use `require_cmd` to check whether external cmds are installed during **runtime**
 
 ####  /myapp.pow
 
     require 'mod/mymod.pow'
     require 'mod/foo.bash'
+    require_cmd 'awk'
 
     mymodfunc
     bar
