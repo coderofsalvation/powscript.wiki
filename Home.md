@@ -4,4 +4,4 @@
 * [FAQ](https://github.com/coderofsalvation/powscript/blob/master/doc/FAQ.md)
 * [Similar projects](https://github.com/coderofsalvation/powscript/blob/master/doc/similar-projects.md)
 * [Why](https://github.com/coderofsalvation/powscript/blob/master/doc/why.md)
-* [Contributing](https://github.com/coderofsalvation/powscript/blob/master/doc/contributing) 
+* [Contributing](https://github.com/coderofsalvation/powscript/blob/master/doc/contributing.md) 
